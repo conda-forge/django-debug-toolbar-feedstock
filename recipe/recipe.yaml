@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "8.0.0"
+  version: "9.0.0"
 
 package:
   name: django-debug-toolbar
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/django-debug-toolbar/django_debug_toolbar-${{ version }}.tar.gz
-  sha256: cae32d3e441e608f39f3f1ca6b3f028c38d5d04d74c98d8ab96d46022dee3163
+  sha256: d9a4cef937196542421425470d5b2c27227c0639f3820ce8e8823ce6884a3a40
 
 build:
   number: 0
